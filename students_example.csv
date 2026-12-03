@@ -1,0 +1,3 @@
+phone,section,remind_minutes,opted_in,elective_groups,course_codes
++919999999999,A,30,true,ENFD:X;MNAC:Y,NPSD
++918888888888,D,60,true,ENFD:Y;MNAC:X,FNTC

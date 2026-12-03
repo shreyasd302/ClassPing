@@ -1,0 +1,16 @@
+DATE MISMATCH: 'Friday, Mar 18' in year 2027 is Thursday. Verify source before sending reminders.
+DATE MISMATCH: 'Friday, Mar 25' in year 2027 is Thursday. Verify source before sending reminders.
+DATE MISMATCH: 'Monday, Mar 21' in year 2027 is Sunday. Verify source before sending reminders.
+DATE MISMATCH: 'Saturday, Mar 19' in year 2027 is Friday. Verify source before sending reminders.
+DATE MISMATCH: 'Saturday, Mar 26' in year 2027 is Friday. Verify source before sending reminders.
+DATE MISMATCH: 'Thursday, Mar 17' in year 2027 is Wednesday. Verify source before sending reminders.
+DATE MISMATCH: 'Thursday, Mar 24' in year 2027 is Wednesday. Verify source before sending reminders.
+DATE MISMATCH: 'Tuesday, Mar 22' in year 2027 is Monday. Verify source before sending reminders.
+DATE MISMATCH: 'Wednesday, Mar 16' in year 2027 is Tuesday. Verify source before sending reminders.
+DATE MISMATCH: 'Wednesday, Mar 23' in year 2027 is Tuesday. Verify source before sending reminders.
+MISSING ROOM: 2027-02-13 EOST (Excel column 18)
+MISSING ROOM: 2027-02-14 EOST (Excel column 21)
+MISSING ROOM: 2027-02-20 EOST (Excel column 18)
+MISSING ROOM: 2027-02-21 EOST (Excel column 21)
+Page 1: cannot match time for NEGA at y=475.4
+Page 1: cannot match time for WBAS at y=510.0

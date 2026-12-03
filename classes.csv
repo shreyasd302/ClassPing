@@ -1,0 +1,309 @@
+date,start,end,course_code,group,room,block,source,review_required
+2026-11-23,08:00,11:00,NEGA,A,F01,Block 10 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-11-23,13:00,16:00,NEGA,B,F01,Block 10 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-11-24,08:00,11:00,NEGA,C,F01,Block 10 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-11-24,13:00,16:00,NEGA,D,F01,Block 10 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-11-25,08:00,11:00,NEGA,A,F01,Block 10 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-11-25,13:00,16:00,NEGA,B,F01,Block 10 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-11-26,08:00,11:00,NEGA,C,F01,Block 10 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-11-26,13:00,16:00,NEGA,D,F01,Block 10 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-11-27,08:00,11:00,NEGA,A,F01,Block 10 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-11-27,13:00,16:00,NEGA,B,F01,Block 10 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-11-30,08:00,11:00,NEGA,C,F01,Block 10 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-11-30,13:00,16:00,NEGA,D,F01,Block 10 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-01,08:00,11:00,NEGA,A,F01,Block 10 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-01,13:00,16:00,NEGA,B,F01,Block 10 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-02,08:00,11:00,NEGA,C,F01,Block 10 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-02,13:00,16:00,NEGA,D,F01,Block 10 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-03,08:00,11:00,NEGA,A,F01,Block 10 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-03,13:00,16:00,NEGA,B,F01,Block 10 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-04,08:00,11:00,NEGA,C,F01,Block 10 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-04,13:00,16:00,NEGA,D,F01,Block 10 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-07,08:00,11:00,NEGA,A,F01,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-07,08:00,10:00,WBAS,C,F02,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-07,13:00,16:00,NEGA,B,F01,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-07,13:00,15:00,WBAS,D,F02,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-08,08:00,11:00,NEGA,C,F01,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-08,08:00,10:00,WBAS,A,F02,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-08,13:00,16:00,NEGA,D,F01,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-08,13:00,15:00,WBAS,B,F02,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-09,08:00,11:00,NEGA,A,F01,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-09,08:00,10:00,WBAS,C,F02,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-09,13:00,16:00,NEGA,B,F01,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-09,13:00,15:00,WBAS,D,F02,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-10,08:00,11:00,NEGA,C,F01,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-10,08:00,10:00,WBAS,A,F02,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-10,13:00,16:00,NEGA,D,F01,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-10,13:00,15:00,WBAS,B,F02,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-11,08:00,11:00,NEGA,A,F01,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-11,08:00,10:00,WBAS,C,F02,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-11,13:00,16:00,NEGA,B,F01,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-11,13:00,15:00,WBAS,D,F02,Block 11 Week 1,"Term 2, Block 10 & 11.pdf",NO
+2026-12-14,08:00,11:00,NEGA,C,F01,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-14,08:00,10:00,WBAS,A,F02,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-14,13:00,16:00,NEGA,D,F01,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-14,13:00,15:00,WBAS,B,F02,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-15,08:00,11:00,NEGA,A,F01,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-15,08:00,10:00,WBAS,C,F02,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-15,13:00,16:00,NEGA,B,F01,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-15,13:00,15:00,WBAS,D,F02,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-16,08:00,11:00,NEGA,C,F01,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-16,08:00,10:00,WBAS,A,F02,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-16,13:00,16:00,NEGA,D,F01,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-16,13:00,15:00,WBAS,B,F02,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-17,08:00,11:00,NEGA,A,F01,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-17,08:00,10:00,WBAS,C,F02,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-17,13:00,16:00,NEGA,B,F01,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-17,13:00,15:00,WBAS,D,F02,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-18,08:00,11:00,NEGA,C,F01,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-18,08:00,10:00,WBAS,A,F02,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-18,13:00,16:00,NEGA,D,F01,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2026-12-18,13:00,15:00,WBAS,B,F02,Block 11 Week 2,"Term 2, Block 10 & 11.pdf",NO
+2027-01-04,08:00,10:00,AITM,D,S03,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-04,08:00,11:00,CSTR,B,S01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-04,08:00,11:00,CSTR,C,F02,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-04,08:00,11:00,PADM,A,F01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-04,13:00,15:00,AITM,C,S03,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-04,13:00,16:00,CSTR,A,S01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-04,13:00,16:00,CSTR,D,F02,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-04,13:00,16:00,PADM,B,F01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-05,08:00,10:00,AITM,A,S03,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-05,08:00,11:00,CSTR,B,S01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-05,08:00,11:00,CSTR,C,F02,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-05,08:00,11:00,PADM,D,F01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-05,13:00,15:00,AITM,B,S03,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-05,13:00,16:00,CSTR,A,S01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-05,13:00,16:00,CSTR,D,F02,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-05,13:00,16:00,PADM,C,F01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-06,08:00,10:00,AITM,D,S03,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-06,08:00,11:00,CSTR,B,S01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-06,08:00,11:00,CSTR,C,F02,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-06,08:00,11:00,PADM,A,F01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-06,13:00,15:00,AITM,C,S03,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-06,13:00,16:00,CSTR,A,S01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-06,13:00,16:00,CSTR,D,F02,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-06,13:00,16:00,PADM,B,F01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-07,08:00,10:00,AITM,A,S03,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-07,08:00,11:00,CSTR,B,S01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-07,08:00,11:00,CSTR,C,F02,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-07,08:00,11:00,PADM,D,F01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-07,13:00,15:00,AITM,B,S03,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-07,13:00,16:00,CSTR,A,S01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-07,13:00,16:00,CSTR,D,F02,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-07,13:00,16:00,PADM,C,F01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-08,08:00,10:00,AITM,D,S03,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-08,08:00,11:00,CSTR,B,S01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-08,08:00,11:00,CSTR,C,F02,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-08,08:00,11:00,PADM,A,F01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-08,13:00,15:00,AITM,C,S03,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-08,13:00,16:00,CSTR,A,S01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-08,13:00,16:00,CSTR,D,F02,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-08,13:00,16:00,PADM,B,F01,Block 12 Week 1,Term 3.xlsx,NO
+2027-01-11,08:00,10:00,AITM,A,S03,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-11,08:00,11:00,CSTR,B,S01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-11,08:00,11:00,CSTR,C,F02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-11,08:00,11:00,PADM,D,F01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-11,13:00,15:00,AITM,B,S03,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-11,13:00,16:00,CSTR,A,S01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-11,13:00,16:00,CSTR,D,F02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-11,13:00,16:00,PADM,C,F01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-12,08:00,10:00,AITM,D,S03,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-12,08:00,11:00,CSTR,B,S01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-12,08:00,11:00,CSTR,C,F02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-12,08:00,11:00,PADM,A,F01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-12,13:00,15:00,AITM,C,S03,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-12,13:00,16:00,CSTR,A,S01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-12,13:00,16:00,CSTR,D,F02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-12,13:00,16:00,PADM,B,F01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-13,08:00,10:00,AITM,A,S03,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-13,08:00,11:00,CSTR,B,S01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-13,08:00,11:00,CSTR,C,F02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-13,08:00,11:00,PADM,D,F01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-13,13:00,15:00,AITM,B,S03,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-13,13:00,16:00,CSTR,A,S01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-13,13:00,16:00,CSTR,D,F02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-13,13:00,16:00,PADM,C,F01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-14,08:00,10:00,AITM,D,S03,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-14,08:00,11:00,CSTR,B,S01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-14,08:00,11:00,CSTR,C,F02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-14,08:00,11:00,PADM,A,F01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-14,13:00,15:00,AITM,C,S03,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-14,13:00,16:00,CSTR,A,S01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-14,13:00,16:00,CSTR,D,F02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-14,13:00,16:00,PADM,B,F01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-15,08:00,10:00,AITM,A,S03,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-15,08:00,11:00,CSTR,B,S02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-15,08:00,11:00,CSTR,C,F02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-15,08:00,11:00,PADM,D,F01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-15,13:00,15:00,AITM,B,S03,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-15,13:00,16:00,CSTR,A,S02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-15,13:00,16:00,CSTR,D,F02,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-15,13:00,16:00,PADM,C,F01,Block 12 Week 2,Term 3.xlsx,NO
+2027-01-18,08:00,11:00,ENFD,X,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-18,08:00,11:00,PADM,E,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-18,13:00,16:00,ENFD,Y,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-18,13:00,16:00,PADM,F,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-18,17:00,20:00,NPSD,,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-19,08:00,11:00,ENFD,X,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-19,08:00,11:00,PADM,G,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-19,13:00,16:00,ENFD,Y,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-19,13:00,16:00,PADM,H,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-19,17:00,20:00,NPSD,,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-20,08:00,11:00,ENFD,X,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-20,08:00,11:00,PADM,E,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-20,13:00,16:00,ENFD,Y,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-20,13:00,16:00,PADM,F,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-20,17:00,20:00,NPSD,,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-21,08:00,11:00,ENFD,X,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-21,08:00,11:00,PADM,G,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-21,13:00,16:00,ENFD,Y,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-21,13:00,16:00,PADM,H,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-21,17:00,20:00,NPSD,,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-22,08:00,11:00,ENFD,X,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-22,08:00,11:00,PADM,E,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-22,13:00,16:00,ENFD,Y,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-22,13:00,16:00,PADM,F,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-22,17:00,20:00,NPSD,,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-23,08:00,11:00,ENFD,X,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-23,08:00,11:00,PADM,G,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-23,13:00,16:00,ENFD,Y,F02,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-23,13:00,16:00,PADM,H,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-23,17:00,20:00,NPSD,,F01,Block 13 Week 1,Term 3.xlsx,NO
+2027-01-25,08:00,11:00,ENFD,X,F02,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-25,08:00,11:00,PADM,E,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-25,13:00,16:00,ENFD,Y,F02,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-25,13:00,16:00,PADM,F,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-25,17:00,20:00,NPSD,,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-27,08:00,11:00,ENFD,X,F02,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-27,08:00,11:00,PADM,G,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-27,13:00,16:00,ENFD,Y,F02,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-27,13:00,16:00,PADM,H,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-27,17:00,20:00,NPSD,,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-28,08:00,11:00,ENFD,X,F02,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-28,08:00,11:00,PADM,E,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-28,13:00,16:00,ENFD,Y,F02,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-28,13:00,16:00,PADM,F,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-28,17:00,20:00,NPSD,,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-29,08:00,11:00,ENFD,X,F02,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-29,08:00,11:00,PADM,G,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-29,13:00,16:00,ENFD,Y,F02,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-29,13:00,16:00,PADM,H,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-01-29,17:00,20:00,NPSD,,F01,Block 13 Week 2,Term 3.xlsx,NO
+2027-02-01,08:00,11:00,MNAC,X,F01,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-01,08:00,10:00,WTPP,E,F02,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-01,13:00,16:00,MNAC,Y,F01,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-01,13:00,15:00,WTPP,F,F02,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-02,08:00,10:00,WTPP,G,F02,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-02,13:00,15:00,WTPP,H,F02,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-03,08:00,11:00,MNAC,X,F01,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-03,08:00,10:00,WTPP,E,F02,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-03,13:00,16:00,MNAC,Y,F01,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-03,13:00,15:00,WTPP,F,F02,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-04,08:00,10:00,WTPP,G,F02,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-04,13:00,15:00,WTPP,H,F02,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-05,08:00,11:00,MNAC,X,F01,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-05,08:00,10:00,WTPP,E,F02,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-05,13:00,16:00,MNAC,Y,F01,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-05,13:00,15:00,WTPP,F,F02,Block 14 Week 1,Term 3.xlsx,NO
+2027-02-08,08:00,10:00,WTPP,G,F02,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-08,13:00,15:00,WTPP,H,F02,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-09,08:00,11:00,MNAC,X,F01,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-09,08:00,10:00,WTPP,E,F02,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-09,13:00,16:00,MNAC,Y,F01,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-09,13:00,15:00,WTPP,F,F02,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-10,08:00,10:00,WTPP,G,F02,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-10,13:00,15:00,WTPP,H,F02,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-11,08:00,11:00,MNAC,X,F01,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-11,08:00,10:00,WTPP,C,F02,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-11,13:00,16:00,MNAC,Y,F01,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-11,13:00,15:00,WTPP,D,F02,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-12,08:00,10:00,WTPP,G,F02,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-12,13:00,15:00,WTPP,H,F02,Block 14 Week 2,Term 3.xlsx,NO
+2027-02-13,08:00,11:00,EOST,,,Block 14 Week 2,Term 3.xlsx,YES
+2027-02-13,13:00,16:00,EOST,,,Block 14 Week 2,Term 3.xlsx,YES
+2027-02-14,08:00,11:00,EOST,,,Block 14 Week 2,Term 3.xlsx,YES
+2027-02-14,13:00,16:00,EOST,,,Block 14 Week 2,Term 3.xlsx,YES
+2027-02-15,08:00,10:00,PIPR,E,F02,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-15,13:00,15:00,PIPR,F,F02,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-16,08:00,11:00,MNAC,X,F01,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-16,08:00,10:00,PIPR,G,F02,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-16,13:00,16:00,MNAC,Y,F01,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-16,13:00,15:00,PIPR,H,F02,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-16,17:30,20:00,EOST,,S04,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-17,08:00,10:00,PIPR,E,F02,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-17,13:00,15:00,PIPR,G,F02,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-18,08:00,11:00,MNAC,X,F01,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-18,08:00,10:00,PIPR,G,F02,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-18,13:00,16:00,MNAC,Y,F01,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-18,13:00,15:00,PIPR,H,F02,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-18,17:30,20:00,EOST,,S04,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-19,08:00,10:00,PIPR,E,F02,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-19,13:00,15:00,PIPR,G,F02,Block 15 Week 1,Term 3.xlsx,NO
+2027-02-20,08:00,11:00,EOST,,,Block 15 Week 1,Term 3.xlsx,YES
+2027-02-20,13:00,16:00,EOST,,,Block 15 Week 1,Term 3.xlsx,YES
+2027-02-21,08:00,11:00,EOST,,,Block 15 Week 1,Term 3.xlsx,YES
+2027-02-21,13:00,16:00,EOST,,,Block 15 Week 1,Term 3.xlsx,YES
+2027-02-22,08:00,11:00,MNAC,X,F01,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-22,08:00,10:00,PIPR,G,F02,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-22,13:00,16:00,MNAC,Y,F01,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-22,13:00,15:00,PIPR,H,F02,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-23,08:00,10:00,PIPR,E,F02,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-23,13:00,15:00,PIPR,F,F02,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-24,08:00,11:00,MNAC,X,F01,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-24,08:00,10:00,PIPR,G,F02,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-24,13:00,16:00,MNAC,Y,F01,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-24,13:00,15:00,PIPR,H,F02,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-25,08:00,10:00,PIPR,E,F02,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-25,13:00,15:00,PIPR,F,F02,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-26,08:00,11:00,MNAC,X,F01,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-26,08:00,10:00,PIPR,G,F02,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-26,13:00,16:00,MNAC,Y,F01,Block 15 Week 2,Term 3.xlsx,NO
+2027-02-26,13:00,15:00,PIPR,H,F02,Block 15 Week 2,Term 3.xlsx,NO
+2027-03-01,08:00,11:00,CMBH,X,F01,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-01,08:00,11:00,FNTC,,F02,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-01,13:00,16:00,CMBH,Y,F01,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-02,08:00,11:00,FNTC,,F02,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-03,08:00,11:00,CMBH,X,F01,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-03,08:00,11:00,FNTC,,F02,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-03,13:00,16:00,CMBH,Y,F01,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-04,08:00,11:00,FNTC,,F02,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-05,08:00,11:00,CMBH,X,F01,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-05,08:00,11:00,FNTC,,F02,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-05,13:00,16:00,CMBH,Y,F01,Block 16 Week 1,Term 3.xlsx,NO
+2027-03-08,08:00,11:00,FNTC,,F02,Block 16 Week 2,Term 3.xlsx,NO
+2027-03-09,08:00,11:00,FNTC,,F02,Block 16 Week 2,Term 3.xlsx,NO
+2027-03-10,08:00,11:00,CMBH,X,F01,Block 16 Week 2,Term 3.xlsx,NO
+2027-03-10,08:00,11:00,FNTC,,F02,Block 16 Week 2,Term 3.xlsx,NO
+2027-03-10,13:00,16:00,CMBH,Y,F01,Block 16 Week 2,Term 3.xlsx,NO
+2027-03-11,08:00,11:00,FNTC,,F02,Block 16 Week 2,Term 3.xlsx,NO
+2027-03-12,08:00,11:00,CMBH,X,F01,Block 16 Week 2,Term 3.xlsx,NO
+2027-03-12,08:00,11:00,FNTC,,F02,Block 16 Week 2,Term 3.xlsx,NO
+2027-03-12,13:00,16:00,CMBH,Y,F01,Block 16 Week 2,Term 3.xlsx,NO
+2027-03-15,08:00,11:00,CMBH,X,F01,Block 17 Week 1,Term 3.xlsx,NO
+2027-03-15,08:00,11:00,SLDS,Y,F02,Block 17 Week 1,Term 3.xlsx,NO
+2027-03-15,13:00,16:00,CMBH,Y,F01,Block 17 Week 1,Term 3.xlsx,NO
+2027-03-15,13:00,16:00,SLDS,X,F02,Block 17 Week 1,Term 3.xlsx,NO
+2027-03-16,08:00,11:00,CMBH,X,F01,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-16,08:00,11:00,SLDS,Y,F02,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-16,13:00,16:00,CMBH,Y,F01,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-16,13:00,16:00,SLDS,X,F02,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-17,08:00,11:00,SLDS,Y,F02,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-17,13:00,16:00,SLDS,X,F02,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-18,08:00,11:00,CMBH,X,F01,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-18,08:00,11:00,SLDS,Y,F02,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-18,13:00,16:00,CMBH,Y,F01,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-18,13:00,16:00,SLDS,X,F02,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-19,08:00,11:00,SLDS,Y,F02,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-19,13:00,16:00,SLDS,X,F02,Block 17 Week 1,Term 3.xlsx,YES
+2027-03-21,08:00,11:00,SLDS,Y,F02,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-21,13:00,16:00,SLDS,X,F02,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-23,08:00,11:00,CMBH,X,F01,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-23,08:00,11:00,SLDS,Y,F02,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-23,13:00,16:00,CMBH,Y,F01,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-23,13:00,16:00,SLDS,X,F02,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-24,08:00,11:00,SLDS,Y,F02,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-24,13:00,16:00,SLDS,X,F02,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-25,08:00,11:00,CMBH,X,F01,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-25,08:00,11:00,SLDS,Y,F02,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-25,13:00,16:00,CMBH,Y,F01,Block 17 Week 2,Term 3.xlsx,YES
+2027-03-25,13:00,16:00,SLDS,X,F02,Block 17 Week 2,Term 3.xlsx,YES

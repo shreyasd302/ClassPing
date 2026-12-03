@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClassPing</string>
+    <string name="app_tagline">Classroom &amp; Timetable Reminders</string>
+    <string name="section_label">Your Section:</string>
+    <string name="remind_lead_label">Reminder Lead Time:</string>
+    <string name="notifications_switch">Enable Class Reminders</string>
+    <string name="select_electives_btn">Select Electives</string>
+    <string name="test_notification_btn">🔔 Test Reminder Notification</string>
+    <string name="todays_classes_title">Today\'s Classes</string>
+    <string name="no_classes_today">No confirmed classes found for today.</string>
+</resources>
